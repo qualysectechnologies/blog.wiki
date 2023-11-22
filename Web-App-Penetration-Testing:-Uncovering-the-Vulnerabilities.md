@@ -1,4 +1,4 @@
-Companies are continually seeking innovative ways to safeguard their web apps due to the rising amount of cyber threats. [Web App Penetration Testing](https://qualysec.com/) is one of these strategies, and it is now an integral component of any effective security plan.
+Companies are continually seeking innovative ways to safeguard their web apps due to the rising amount of cyber threats. [Web App Penetration Testing](https://qualysec.com/services/web-application-penetration-testing/) is one of these strategies, and it is now an integral component of any effective security plan.
 Penetration testing, also known as Pen Test or Pen Testing, is becoming increasingly popular. The pen testing industry is predicted to grow from $1.7 billion in 2020 to $4.5 billion by 2025, according to market reports. In this post, we will explain what penetration testing for a web application is, why it is vital, and what defensive value it provides.
 
 What is Web Application Penetration Testing?
@@ -48,5 +48,6 @@ Regular evaluations maintain continuing security, such as after large modificati
 
 Conclusion
 Web apps are useful, cost-effective, and offer value. However, most systems are publicly available via the Internet, and data may be retrieved readily by anybody willing to conduct research. Furthermore, even the most sophisticated web applications are vulnerable to flaws in both design and configuration that hackers may discover and exploit. 
-As a result, the roadmap should be emphasized. Secure your web applications today for an attack-free tomorrow. Get professional help while testing your application and let them be your helping hands.
+As a result, the roadmap for [web app pen testing](https://qualysec.com/services/) should be emphasized. Secure your web applications today for an attack-free tomorrow. Get professional help while testing your application and let them be your helping hands.
 Hope you liked this, happy reading!
+
